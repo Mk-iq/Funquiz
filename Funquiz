@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="auto">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Quiz</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            text-align:center;
+        }
+
+        #Text1{
+            background: linear-gradient(to right, rgb(206, 63, 170), rgb(126, 98, 190));
+            font-size: 40px;
+            color: white;
+            padding: 20px;
+        }
+        .btn-container{
+            display: flex;
+            justify-content: center;
+            gap: 20px;  
+            margin-top: 40px;
+        }
+
+        button{
+            width:150px;
+            padding:10px;
+            border-radius:20px;
+            border:none;
+            font-size:16px;
+            cursor:pointer;
+            transition: all 0.3s ease;
+        }
+
+        #Button1{
+            background-color: chartreuse;
+        }
+#Button1:hover{
+    background-color: green;
+    color:white;
+    transform: scale(1.1);   /* little zoom */
+}
+        #Button2{
+            background-color: red;
+            color:white;
+        }
+        #Button2:hover{
+    background-color: darkred;
+    transform: scale(1.1)}
+
+    </style>
+
+</head>
+<body>
+
+    <h1 id="Text1">Do you have a brain?</h1>
+
+    <div class="btn-container">
+        <button id="Button1">Yes</button>
+        <button id="Button2">No</button>
+    </div>
+    
+</body>
+
+<script>
+   document.getElementById("Button1").onclick = function(){
+      document.getElementById("Text1").innerHTML = "NO use!"
+   }
+
+   document.getElementById("Button2").onclick = function(){
+      document.getElementById("Text1").innerHTML = "Go to the mental hospital"
+   }
+</script>
+
+</html>
